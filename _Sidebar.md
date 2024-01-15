@@ -6,7 +6,7 @@
 ## Staty
 * ### [List Statov](https://github.com/Foxagone/hypercube/wiki/List-Statov)
 * ### [Poškodenie](https://github.com/Foxagone/hypercube/wiki/Po%C5%A1kodenie#po%C5%A1kodenie)
-* ### Modifikácia Statov
+* ### [Modifikácia Statov](https://github.com/Foxagone/hypercube/wiki/Modifik%C3%A1cia-statov)
 ***
 
 ## Itemy
