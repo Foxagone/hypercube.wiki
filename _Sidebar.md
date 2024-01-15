@@ -1,9 +1,12 @@
 # **Hypercube Dev Docs**
-## Domov
+## [Domov](https://github.com/Foxagone/hypercube/wiki)
 
 ***
 
-## Staty
+## RPG Core
+### Staty
+### Classy
+### Skilly
 
 ***
 
