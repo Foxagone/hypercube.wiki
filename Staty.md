@@ -95,6 +95,31 @@ id: `crit_damage`
 - V /upgrade je `crit_chance` a `crit_damage` spolu ako "Štěstí"
 - 1 bod v state == +1% Poškodenie Krit. Zásahu (Default = 150%)
 
+## MISC
+
+#### FEROCITY
+id: `ferocity`
+
+- Experimental stat v Hypercube v1.2
+- 1 bod v state == +1% Šanca že zasiahneš 2x naraz
+
+#### SKILL BOOST
+id: `{skill}_boost`
+_{skill} = názov daného skillu_
+
+- Pridané v Hypercube v1.2
+- 1 bod v state == +1% XP Multiplier z daného Skillu
+
+#### LOYALTY
+id: `loyalty`
+
+- Pridané v Hypercube v1.2
+- 1 bod v state == +1% Multiplier pre Pet XP
+
+
+
+
+
 
 
 
