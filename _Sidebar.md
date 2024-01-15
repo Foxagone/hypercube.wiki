@@ -11,4 +11,4 @@
 
 ## Itemy
 * ### [Pridávanie itemov](https://github.com/Foxagone/hypercube/wiki/Prid%C3%A1vanie-Itemov)
-* #### [Atributy](https://github.com/Foxagone/hypercube/wiki/Atributy)
+* ##### [2. Atributy](https://github.com/Foxagone/hypercube/wiki/Atributy)
