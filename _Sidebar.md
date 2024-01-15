@@ -5,7 +5,7 @@
 
 ## Staty
 * ### [List Statov](https://github.com/Foxagone/hypercube/wiki/List-Statov)
-* ### Classy
+* ### Poškodenie
 * ### Skilly
 
 ***
