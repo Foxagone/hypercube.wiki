@@ -3,10 +3,10 @@
 
 ***
 
-> ``## RPG Core``
-> ``### Staty``
-> ``### Classy``
-> ``### Skilly``
+## RPG Core
+* ### Staty
+* ### Classy
+* ### Skilly
 
 ***
 
