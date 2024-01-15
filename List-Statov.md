@@ -39,7 +39,7 @@ id: `speed`
 
 ## BASE_DAMAGE
 
-Pre lepšie pochopenie pozri typy poškodenia.
+Pre lepšie pochopenie pozri [typy poškodenia](https://github.com/Foxagone/hypercube/wiki/Po%C5%A1kodenie#typy-po%C5%A1kodenia).
 
 #### DEXTERITY
 id: `dexterity`
@@ -61,7 +61,7 @@ id: `wisdom`
 
 ## ITEM_DAMAGE
 
-Pre lepšie pochopenie pozri typy poškodenia.
+Pre lepšie pochopenie pozri [typy poškodenia](https://github.com/Foxagone/hypercube/wiki/Po%C5%A1kodenie#typy-po%C5%A1kodenia).
 
 #### ATTACK DAMAGE
 id: `attack_damage`
