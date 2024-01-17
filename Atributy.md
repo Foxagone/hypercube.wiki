@@ -8,6 +8,7 @@ V praxi sa atributy pridávajú pomocou commandu alebo pomocou dopísania NBT ta
 
 
 ### Medzi atributy patria:
+* Poškodenie ktoré item dáva
 * Staty ktoré item pridáva
 * Level potrebný na použitie itemu
 
