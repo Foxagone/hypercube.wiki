@@ -26,7 +26,7 @@ Touto metódou sa atributy pridávaju itemy ešte predtým ako sa vytvorí samot
 
 Atributa môže byť ID akéhokoľvek [statu](https://github.com/Foxagone/hypercube/wiki/List-Statov) alebo potrebný level na použitie itemu*.
 
-* - Potrebný level na použitie itemu sa zapisuje ako `{item}_level` s tým že `{item}` je typ itemu ktorému potrebný level udeľuješ
+* Potrebný level na použitie itemu sa zapisuje ako `{item}_level` s tým že `{item}` je typ itemu ktorému potrebný level udeľuješ
 
 Príklady:
 
