@@ -15,7 +15,6 @@ _ID itemu by malo byť meno itemu bez diakritiky, malými písmenami a s `_` nam
 
 _ale prípadne to môže byť aj niečo iné, hlavne aby podľa ID bolo vidieť o aký item sa jedná._
 
-## GUI
 Po úspešnom vytvorení itemu sa ti otvorí ExecutableItems GUI kde sa nastavujú základné vlastnosti custom itemu.
 
 Pre info o tom ako je potrebné nastaviť svoj item si prečítaj tu.
